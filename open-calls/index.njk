@@ -1,0 +1,121 @@
+---
+layout: layouts/base.njk
+title: "Join the register: work with WildWooHoo"
+description: "Collaborate with WildWooHoo. The disciplines we work across, a register for creators, and partnership pathways for institutions and funders."
+author: WildWooHoo Studio
+og:
+  title: "Work with us: join the collaborator register"
+  description: "Book or commission WildWooHoo. Talks, workshops, school visits, songs, films and partnerships for institutions, funders, and commissioners."
+  image: "https://wildwoohoo.com/og-card.png?v=20260711"
+twitter:
+  title: "Work with us: join the collaborator register"
+  description: "Book or commission WildWooHoo. Talks, workshops, songs, films and partnerships."
+jsonld: |
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Back a project: fund new science-led work",
+    "description": "The WildWooHoo Creative Register for individual creators plus partner-with-us pathways for institutions, funders, and commissioners.",
+    "url": "https://wildwoohoo.com/collaborate/",
+    "isPartOf": {"@type": "WebSite", "name": "WildWooHoo", "url": "https://wildwoohoo.com/"},
+    "publisher": {"@id": "https://wildwoohoo.com/#org"}
+  }
+---
+<section class="masthead" id="intro" aria-labelledby="page-title">
+  <div class="wrap masthead-inner">
+    <p class="kicker">For artists and scientists</p>
+    <h1 id="page-title">Join the register</h1>
+    <p class="lede">The studio hires artists, scientists and scientist-artists project by project. Join the register, and we come to you when a project matches your work.</p>
+    <p class="deal">Joining takes one short form. Any collaboration is agreed project by project, in writing, with credit on published outputs.</p>
+    <div class="actions"><a class="btn" href="#apply">Join the register</a></div>
+  </div>
+</section>
+
+<section class="section dark" id="apply" aria-labelledby="apply-title">
+  <div class="wrap form-grid">
+    <div>
+      <h2 id="apply-title">Register</h2>
+      <p class="soft">Join the register, our list of collaborators we call on for paid projects, if you want to work with us. We welcome artists, scientists and scientist-artists, and we work to widen who takes part. One short form, reviewed on a rolling basis. If something fits, we will be in touch.</p>
+    </div>
+    <form class="form" method="POST" action="https://api.web3forms.com/submit" data-next="/collaborate/thanks/?form=open_calls">
+      <input type="hidden" name="access_key" value="b394a16c-f720-4025-8cdc-04b354d5dc38">
+      <input type="hidden" name="subject" value="New Creative Register application - wildwoohoo.com">
+      <input type="hidden" name="from_name" value="WildWooHoo Creative Register">
+      <input type="hidden" name="redirect" value="https://wildwoohoo.com/collaborate/thanks/?form=open_calls">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="field"><label for="oc-name">Full name *</label><input id="oc-name" type="text" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="oc-email">Email *</label><input id="oc-email" type="email" name="email" autocomplete="email" required></div>
+      <div class="field"><label for="oc-disc">Primary discipline *</label>
+        <select id="oc-disc" name="discipline" required>
+                  <option value="">Choose one&hellip;</option>
+                  <option>Music producer</option>
+                  <option>Songwriter</option>
+                  <option>Vocalist / topline</option>
+                  <option>Filmmaker / DOP</option>
+                  <option>Editor</option>
+                  <option>Animator</option>
+                  <option>Illustrator / book designer</option>
+                  <option>Choreographer / movement director</option>
+                  <option>Photographer</option>
+                  <option>Stylist / art director</option>
+                  <option>Writer / story</option>
+                  <option>Short-form / social producer</option>
+                  <option>Behavioural / ecology researcher</option>
+                  <option>Designer / app developer</option>
+                  <option>Other</option></select>
+      </div>
+      <div class="field"><label for="oc-loc">City / region *</label><input id="oc-loc" type="text" name="location" autocomplete="address-level2" placeholder="e.g. Canberra, AU" required></div>
+      <div class="field full"><label for="oc-port">Two or three links to your work *</label><textarea id="oc-port" name="portfolio" rows="3" spellcheck="false" autocapitalize="off" placeholder="Spotify, YouTube, Vimeo, Behance, Instagram, personal site - paste up to 3 links" required></textarea></div>
+      <fieldset class="areas full">
+        <legend>Areas you'd like to collaborate on</legend>
+        <p class="soft">Tick any that resonate. We will prioritise these when projects in those areas open.</p>
+        <div class="areas-grid">
+          <label class="area"><input type="checkbox" name="area_music" value="music"> <span>Music</span></label>
+          <label class="area"><input type="checkbox" name="area_film" value="film-video"> <span>Film &amp; video</span></label>
+          <label class="area"><input type="checkbox" name="area_animation" value="animation"> <span>Animation &amp; illustration</span></label>
+          <label class="area"><input type="checkbox" name="area_movement" value="movement"> <span>Movement</span></label>
+          <label class="area"><input type="checkbox" name="area_photography" value="photography"> <span>Photography &amp; styling</span></label>
+          <label class="area"><input type="checkbox" name="area_research" value="research"> <span>Research</span></label>
+          <label class="area"><input type="checkbox" name="area_writing" value="writing-story"> <span>Writing &amp; story</span></label>
+          <label class="area"><input type="checkbox" name="area_design_apps" value="design-apps"> <span>Design + apps</span></label>
+        </div>
+      </fieldset>
+      <div class="field full"><label for="oc-note">Anything you want to add?</label><textarea id="oc-note" name="note" rows="3" placeholder="Availability, languages, prior credits, accessibility needs - anything that helps us place you well. Optional."></textarea></div>
+      <p class="soft full-row">Joining the register is not an offer of work. Any collaboration is agreed project by project, in writing, with credit on published outputs.</p>
+      <label class="consent"><input type="checkbox" name="consent" required><span>I consent to WildWooHoo storing these details on its collaborator register so it can consider me for future projects. My details are not shared with third parties, and I can ask for them to be removed at any time by emailing hello@wildwoohoo.com.</span></label>
+      <p class="form-error" role="alert" hidden>Something went wrong - your text is still here. Or email <a href="mailto:hello@wildwoohoo.com?subject=Creative%20Register">hello@wildwoohoo.com</a>.</p>
+      <div class="submit-row">
+        <button class="btn" type="submit">Add me to the register</button>
+        <p class="soft">Form not working? Email <a href="mailto:hello@wildwoohoo.com?subject=Creative%20Register">hello@wildwoohoo.com</a> directly.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="row" id="disciplines">
+      <h2 class="row-title">Disciplines</h2>
+      <div class="row-body">
+        <p>Our projects draw on many crafts and many sciences. We work with creators and researchers across these areas.</p>
+        <ul class="chips">
+          <li>Music</li>
+          <li>Film &amp; video</li>
+          <li>Animation &amp; illustration</li>
+          <li>Movement</li>
+          <li>Photography &amp; styling</li>
+          <li>Research</li>
+          <li>Writing &amp; story</li>
+          <li>Design &amp; apps</li>
+        </ul>
+      </div>
+    </div>
+    <div class="row" id="contact-cta">
+      <h2 class="row-title">Contact</h2>
+      <div class="row-body">
+        <p>Tell us about the project and what you need. We will read it and reply.</p>
+        <div class="actions"><a class="btn-line" href="mailto:hello@wildwoohoo.com?subject=Partnership%20enquiry">Partnership enquiry</a></div>
+      </div>
+    </div>
+  </div>
+</section>
