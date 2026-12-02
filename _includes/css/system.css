@@ -441,3 +441,18 @@ div.article-back { margin-top: 40px; padding-top: 24px; border-top: 1px solid va
 .news-intro { max-width: 70ch; }
 .news-featured { margin: 56px 0 0; padding: clamp(20px, 3vw, 32px); background: var(--white); border: 1px solid var(--line); border-radius: var(--r); }
 .news-featured .names { margin: 12px 0 0; color: var(--ink); }
+
+/* ---------- Long document pages: /sci-pop/ and the like (2 Dec 2026) ---------- */
+.doc > * + * { margin-top: 1em; }
+.doc figure.doc-fig { margin: 24px 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); padding: 20px 18px; }
+.doc figure.doc-fig img { margin-inline: auto; }
+.doc figcaption { margin-top: 12px; font-size: .875rem; line-height: 1.45; color: var(--ink-soft); text-align: center; }
+.doc .video { margin: 24px 0 8px; }
+.doc .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.doc-meta { font-size: var(--fs-small); color: var(--ink-soft); }
+.doc blockquote { margin: 16px 0; padding: 6px 0 6px 20px; border-left: 3px solid var(--cobalt); color: var(--ink); font-style: italic; }
+.doc details.doc-faq { border-top: 1px solid var(--line); padding: 14px 0; }
+.doc details.doc-faq:last-child { border-bottom: 1px solid var(--line); }
+.doc details.doc-faq summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.doc details.doc-faq p { margin: 10px 0 0; }
+.doc ul:not([class]) { padding-left: 1.2em; }
