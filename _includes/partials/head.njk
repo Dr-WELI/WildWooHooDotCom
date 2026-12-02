@@ -12,13 +12,20 @@
 <meta name="theme-color" content="#F8F9FB">
 <meta name="author" content="{{ author or 'WildWooHoo Studio' }}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ og.title or title }}">
 <meta property="og:description" content="{{ og.description or description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:image" content="{{ og.image or site.ogImage }}">
 <meta property="og:locale" content="en_AU">
+{%- if article %}
+<meta property="article:published_time" content="{{ article.published }}">
+<meta property="article:section" content="{{ article.section }}">
+{%- for t in article.tags %}
+<meta property="article:tag" content="{{ t }}">
+{%- endfor %}
+{%- endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ twitter.title or og.title or title }}">
 <meta name="twitter:description" content="{{ twitter.description or og.description or description }}">

@@ -276,3 +276,39 @@ strong { font-weight: 600; color: var(--ink); }
 .news-list a { color: var(--ink); font-weight: 600; text-decoration: none; }
 .news-list a:hover { color: var(--cobalt); text-decoration: underline; }
 @media (max-width: 600px) { .news-list li { grid-template-columns: 1fr; } }
+
+/* =============================================================================
+   News articles in the light look (WELI 2 Dec 2026: "the news still have the
+   old desing"). One reading column, the article's own figures, sources and
+   funder acknowledgements under the text.
+   ========================================================================== */
+.article { width: min(100% - 2 * var(--gutter), 46rem); margin-inline: auto; padding: clamp(48px, 7vw, 96px) 0 var(--section); }
+.article-head h1 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.06; margin-bottom: 18px; }
+.article-byline { font-size: var(--fs-small); color: var(--ink-soft); margin: 0 0 28px; }
+.article-lede { font-size: clamp(1.125rem, 1.8vw, 1.3rem); line-height: 1.55; color: var(--ink); margin: 0 0 40px; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+.article-body h2 { font-size: 1.5rem; line-height: 1.2; margin: 2em 0 .6em; }
+.article-body h3 { margin: 1.6em 0 .5em; }
+.article-body ul, .article-body ol { margin: 0 0 1.2em; padding-left: 1.2em; }
+.article-body li { margin-bottom: 10px; }
+.article-body li::marker { color: var(--cobalt); }
+.article-body blockquote { margin: 1.8em 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--cobalt); color: var(--ink); font-size: 1.15rem; line-height: 1.55; }
+.article-body blockquote p:last-of-type { margin-bottom: 0; }
+.article-body blockquote cite { display: block; font-style: normal; font-size: var(--fs-small); color: var(--ink-soft); margin-top: 10px; }
+.article-body figure { margin: 2em 0; }
+.article-body figure img, .article-body figure video { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--mist); }
+.article-body figcaption { font-size: .8125rem; line-height: 1.5; color: var(--ink-soft); margin-top: 10px; }
+.article-body iframe { display: block; width: 100%; border: 0; border-radius: 12px; }
+.fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.fig-pair img { height: 100%; object-fit: cover; }
+.fig-clip { max-width: 420px; margin-inline: auto !important; }
+.article-aside { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: var(--fs-small); }
+.article-aside h2 { font: 600 var(--fs-label)/1.4 var(--font); letter-spacing: 0; color: var(--cobalt); margin: 0 0 12px; }
+.article-aside ul { margin: 0; padding-left: 1.1em; }
+.article-aside li { margin-bottom: 10px; }
+.article-ack { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 48px; padding: 24px 0; border-block: 1px solid var(--line); }
+.article-ack img { width: 180px; height: auto; }
+.article-ack p { margin: 0; font-size: var(--fs-small); color: var(--ink); max-width: 32ch; }
+.article-back { margin: 40px 0 0; font-weight: 600; }
+.article-back a { text-decoration: none; }
+.article-back a:hover { text-decoration: underline; }
+@media (max-width: 520px) { .fig-pair { grid-template-columns: 1fr; } }

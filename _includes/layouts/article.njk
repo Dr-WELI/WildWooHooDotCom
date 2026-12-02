@@ -1,0 +1,33 @@
+---
+layout: layouts/base.njk
+ogType: article
+---
+{#- A news article in the light look. Front matter: dateline (as printed),
+    article.published (ISO), article.section, headline, byline, lede,
+    and more (a list of {url, label}) for "More from the journal". -#}
+<article class="article">
+  <header class="article-head">
+    <p class="kicker"><time datetime="{{ article.published | truncate(10, true, '') }}">{{ dateline }}</time> &middot; {{ article.section }}</p>
+    <h1>{{ headline or title }}</h1>
+    {%- if byline %}
+    <p class="article-byline">{{ byline | safe }}</p>
+    {%- endif %}
+    {%- if lede %}
+    <p class="article-lede">{{ lede | safe }}</p>
+    {%- endif %}
+  </header>
+  <div class="article-body">
+{{ content | safe }}
+  </div>
+  {%- if more %}
+  <aside class="article-aside" aria-labelledby="more-title">
+    <h2 id="more-title">More from the journal</h2>
+    <ul>
+      {%- for m in more %}
+      <li><a href="{{ m.url }}">{{ m.label | safe }}</a></li>
+      {%- endfor %}
+    </ul>
+  </aside>
+  {%- endif %}
+  <p class="article-back"><a href="/news/">&larr; Back to all news</a></p>
+</article>
