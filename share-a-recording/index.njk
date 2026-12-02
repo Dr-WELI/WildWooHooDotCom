@@ -1,0 +1,175 @@
+---
+layout: layouts/base.njk
+title: "Share a recording with WildWooHoo | Animal sound for sci pop"
+description: "For researchers and recordists of animal sound. Send a link to your recordings and say how they may be used and credited. Nothing is released or published before your written OK."
+author: WildWooHoo Studio
+og:
+  title: "Share a recording with WildWooHoo"
+  description: "For researchers and recordists of animal sound. Send a link, set the terms and the credit. Nothing is released or published before your written OK."
+headerCta:
+  label: "Share a recording"
+  href: "#share"
+jsonld: |
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://wildwoohoo.com/share-a-recording/",
+    "name": "Share a recording with WildWooHoo",
+    "url": "https://wildwoohoo.com/share-a-recording/",
+    "description": "For researchers and recordists of animal sound. Send a link to your recordings and say how they may be used and credited. Nothing is released or published before your written OK.",
+    "isPartOf": {"@type": "WebSite", "name": "WildWooHoo", "url": "https://wildwoohoo.com/"},
+    "publisher": {"@id": "https://wildwoohoo.com/#org"}
+  }
+---
+<section class="masthead" id="intro" aria-labelledby="page-title">
+  <div class="wrap masthead-inner">
+    <p class="kicker">Share a recording</p>
+    <h1 id="page-title">Share your recordings of animal sound.</h1>
+    <p class="lede">For researchers and recordists. Send a link to your recordings, and say how they may be used and how you want to be credited.</p>
+    <p class="deal">Nothing is released or published before your written OK.</p>
+    <div class="actions"><a class="btn" href="#share">Share a recording</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="row" id="why">
+      <h2 class="row-title">Why</h2>
+      <div class="row-body">
+        <p class="lead">Dr WELI makes sci pop: pop songs that carry science, real and imagined. He is an evolutionary ecologist, and he listens to recordings of animals and places as material for new music.</p>
+        <p>Every sound he uses keeps its research team, recordists, papers and institutions in the credits.</p>
+      </div>
+    </div>
+
+    <div class="row" id="terms">
+      <h2 class="row-title">Terms</h2>
+      <div class="row-body">
+        <p>You choose: your own licence, or WELI's Recording use terms. What WELI may do with a recording, in the terms' own words:</p>
+        <ul class="terms">
+          <li><strong>Listening.</strong> "I keep your files privately, to listen, to separate the sounds and to try ideas. Nothing goes into a released track, and nothing is published, before your written OK."</li>
+          <li><strong>One approved track.</strong> "With your written OK for a passage in one track, I may use it in that track, released as WELI through WildWooHoo on streaming and download platforms; in live performances of the track; and in the track's official video and short promotional clips of it on social media. You can leave out live, video or social use. It is a digital release on streaming platforms, so the use is commercial. If your recording allows only non-commercial use, tell me, and I keep it for listening only."</li>
+        </ul>
+        <p>Choosing them on the form agrees to the listening stage only. A release still needs your written OK for that passage in that track; an email is enough.</p>
+        <p>For the full terms, write to <a href="mailto:hello@wildwoohoo.com?subject=Recording%20use%20terms">hello@wildwoohoo.com</a>.</p>
+      </div>
+    </div>
+
+    <div class="row" id="how">
+      <h2 class="row-title">How</h2>
+      <div class="row-body">
+        <ol class="steps">
+          <li>Put the files somewhere you can share a link to: Drive, Dropbox, Zenodo or a repository. Field recordings are large, so a link works better than an upload.</li>
+          <li>Fill in the form. The needed fields take about two minutes.</li>
+          <li>WELI replies, and listens under the terms you chose.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="share" aria-labelledby="share-title">
+  <div class="wrap form-grid">
+    <div>
+      <h2 id="share-title">Share a recording</h2>
+      <p class="soft">Fields marked * are needed. Everything else helps the credits and the listening, so add what you know.</p>
+      <p class="soft">Prefer email? Write to <a href="mailto:hello@wildwoohoo.com?subject=Share%20a%20recording">hello@wildwoohoo.com</a>.</p>
+    </div>
+    <form class="form" id="share-form" method="POST" action="https://api.web3forms.com/submit">
+      <input type="hidden" name="access_key" value="b394a16c-f720-4025-8cdc-04b354d5dc38">
+      <input type="hidden" name="subject" value="Share a recording">
+      <input type="hidden" name="from_name" value="WildWooHoo Share a recording">
+      <input type="hidden" name="redirect" value="https://wildwoohoo.com/share-a-recording/thanks/">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="field"><label for="r-name">Name *</label><input id="r-name" type="text" name="Name" autocomplete="name" required></div>
+      <div class="field"><label for="r-email">Email *</label><input id="r-email" type="email" name="Email" autocomplete="email" required></div>
+      <div class="field full"><label for="r-inst">Institution *</label><input id="r-inst" type="text" name="Institution" autocomplete="organization" required placeholder="University, museum, agency or archive"></div>
+      <div class="field"><label for="r-recordist">Recordist, if not you</label><input id="r-recordist" type="text" name="Recordist (if not you)"></div>
+      <div class="field"><label for="r-team">Research team</label><input id="r-team" type="text" name="Research team" placeholder="Lab, group or project"></div>
+      <div class="field full"><label for="r-owner">Who owns the recordings, if not you?</label><input id="r-owner" type="text" name="Owner (if not you)"></div>
+      <div class="field full"><label for="r-species">Species</label><input id="r-species" type="text" name="Species" placeholder="Scientific names, or &quot;soundscape, many species&quot;"></div>
+      <div class="field"><label for="r-country">Country</label><input id="r-country" type="text" name="Country" autocomplete="country-name"></div>
+      <div class="field"><label for="r-site">Site</label><input id="r-site" type="text" name="Site" placeholder="Site name"></div>
+      <div class="field"><label for="r-coords">Coordinates</label><input id="r-coords" type="text" name="Coordinates" placeholder="Optional"></div>
+      <div class="field"><label for="r-show">May we show the place?</label>
+        <select id="r-show" name="Show the place (exact / region only / do not show)">
+          <option value="">Choose one</option>
+          <option>exact</option>
+          <option>region only</option>
+          <option>do not show</option>
+        </select>
+      </div>
+      <div class="field full"><label for="r-when">When was it recorded?</label><input id="r-when" type="text" name="Recorded (date and time, or year)" placeholder="Date and time, or the year if that is all you know"></div>
+      <div class="field full"><label for="r-link">Link to the recordings *</label><input id="r-link" type="url" name="Recordings (link)" required placeholder="https://"></div>
+      <div class="field"><label for="r-format">Format and sample rate</label><input id="r-format" type="text" name="Format and sample rate" placeholder="e.g. WAV, 48 kHz"></div>
+      <div class="field"><label for="r-raw">Raw or processed?</label>
+        <select id="r-raw" name="Raw or processed">
+          <option value="">Choose one</option>
+          <option>raw</option>
+          <option>processed (filtered, denoised or restored)</option>
+          <option>some of each</option>
+        </select>
+      </div>
+      <div class="field full"><label for="r-cat">Collection or catalogue numbers</label><input id="r-cat" type="text" name="Catalogue numbers" placeholder="If deposited, e.g. FNJV 0012345"></div>
+      <div class="field"><label for="r-licence">Licence *</label>
+        <select id="r-licence" name="Licence (my own licence / WELI's Recording use terms)" required>
+          <option value="">Choose one</option>
+          <option>my own licence</option>
+          <option>WELI's Recording use terms</option>
+        </select>
+      </div>
+      <div class="field"><label for="r-licence-detail">Your licence, if your own</label><input id="r-licence-detail" type="text" name="Licence details" placeholder="e.g. CC BY 4.0"></div>
+      <div class="field full"><label for="r-music">May the recordings be used in released music? *</label>
+        <select id="r-music" name="Use in released music (yes / ask me first / no, listening and research only)" required>
+          <option value="">Choose one</option>
+          <option>yes</option>
+          <option>ask me first</option>
+          <option>no, listening and research only</option>
+        </select>
+      </div>
+      <div class="field full"><label for="r-credit">How do you want to be credited? *</label><textarea id="r-credit" name="Credit wording" rows="3" required placeholder="The exact wording, as it should appear in the credits"></textarea></div>
+      <div class="field full"><label for="r-papers">Papers or DOI</label><input id="r-papers" type="text" name="Papers or DOI" placeholder="Publications or dataset DOI to cite"></div>
+      <div class="field full"><label for="r-ref">Who referred you, or how you heard about this</label><input id="r-ref" type="text" name="Referred by"></div>
+      <label class="consent"><input type="checkbox" name="Listening stage agreed (clause 3)" value="yes" required><span>I agree to the listening stage: WELI keeps the files privately to listen, separate the sounds and try ideas, and nothing is released or published before my written OK. *</span></label>
+      <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I am happy for WildWooHoo to hold these details to reply and to keep the credits. See the <a href="/privacy/">privacy page</a>. *</span></label>
+      <p class="form-error" role="alert" hidden>Something went wrong - your answers are still here. Or email <a href="mailto:hello@wildwoohoo.com?subject=Share%20a%20recording">hello@wildwoohoo.com</a>.</p>
+      <div class="submit-row">
+        <button class="btn" type="submit">Share my recordings</button>
+        <p class="soft">No files are uploaded here, only the link.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+(function(){
+  /* One email per submission, every field on its own labelled line: empty
+     optional fields go as "not given", and the subject carries the name
+     (agreed with the Correspondence session, 2 Dec 2026). Without
+     JavaScript the form still posts, with the subject "Share a recording". */
+  var form = document.getElementById('share-form');
+  if (!form || !window.fetch || !window.FormData) return;
+  var err = form.querySelector('.form-error');
+  var btn = form.querySelector('[type="submit"]');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (err) err.hidden = true;
+    var data = new FormData(form);
+    form.querySelectorAll('input[name]:not([type="hidden"]):not([type="checkbox"]), select[name], textarea[name]').forEach(function (el) {
+      if (!String(el.value).trim()) data.set(el.name, 'not given');
+    });
+    data.set('subject', 'Share a recording: ' + String(data.get('Name') || '').trim());
+    var label = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+    fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        window.location.href = '/share-a-recording/thanks/';
+      })
+      .catch(function () {
+        if (btn) { btn.disabled = false; btn.textContent = label; }
+        if (err) { err.hidden = false; err.scrollIntoView({ block: 'nearest' }); }
+      });
+  });
+})();
+</script>
