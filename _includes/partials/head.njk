@@ -28,6 +28,9 @@
 <meta property="og:locale" content="en_AU">
 {%- if article %}
 <meta property="article:published_time" content="{{ article.published }}">
+{%- if article.modified %}
+<meta property="article:modified_time" content="{{ article.modified }}">
+{%- endif %}
 <meta property="article:section" content="{{ article.section }}">
 {%- for t in article.tags %}
 <meta property="article:tag" content="{{ t }}">

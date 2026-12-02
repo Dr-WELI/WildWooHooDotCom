@@ -7,8 +7,12 @@ ogType: article
     and more (a list of {url, label}) for "More from the journal". -#}
 <article class="article">
   <header class="article-head">
+    {%- if kicker %}
+    <p class="kicker">{{ kicker | safe }}</p>
+    {%- else %}
     <p class="kicker"><time datetime="{{ article.published | truncate(10, true, '') }}">{{ dateline }}</time> &middot; {{ article.section }}</p>
-    <h1>{{ headline or title }}</h1>
+    {%- endif %}
+    <h1>{{ (headline or title) | safe }}</h1>
     {%- if byline %}
     <p class="article-byline">{{ byline | safe }}</p>
     {%- endif %}
@@ -29,5 +33,7 @@ ogType: article
     </ul>
   </aside>
   {%- endif %}
+  {%- if not customFooter %}
   <p class="article-back"><a href="/news/">&larr; Back to all news</a></p>
+  {%- endif %}
 </article>
