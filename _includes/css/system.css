@@ -484,3 +484,6 @@ div.article-back { margin-top: 40px; padding-top: 24px; border-top: 1px solid va
 .card-cta:hover { text-decoration: underline; }
 .card-cta.is-quiet { font-weight: 500; color: var(--ink-soft); }
 @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
+/* a quoted line inside a row, e.g. the credit format on /bioacoustics/ (14 Dec 2026) */
+.row-body blockquote { margin: 1.2em 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--cobalt); color: var(--ink); }
+.row-body blockquote p { margin: 0; }
