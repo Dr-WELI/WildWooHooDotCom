@@ -407,6 +407,42 @@ strong { font-weight: 600; color: var(--ink); }
 .en-opt { font-weight: 400; color: var(--ink-soft); }
 .en-form .submit-row p { font-size: .8125rem; margin: 0; }
 @media (max-width: 860px) { .en-quote { grid-template-columns: 1fr; } }
+/* Sci Pop Energiser page, combing pass 21 Dec 2026 (WELI: "Sci Pop Energiser needs to be spelled bigger"). Classes used on that page only. */
+.en-hero h1.en-title { font-size: clamp(3.8rem, 8.2vw, 6.75rem); line-height: .92; letter-spacing: -.035em; font-weight: 700; font-variation-settings: "wdth" 112; max-width: none; margin: 0 0 clamp(24px, 3.5vw, 44px); }
+.en-promise { font-size: clamp(1.375rem, 2.3vw, 1.8rem); line-height: 1.25; letter-spacing: -.01em; color: var(--ink); font-weight: 500; max-width: 24ch; margin: 0; }
+.en-promise + .en-lede { margin-top: 16px; }
+.en-events { list-style: none; margin: 0 0 clamp(40px, 5vw, 64px); padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 28px; }
+.en-events li { padding: 14px 0; border-top: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: 1.0625rem; line-height: 1.35; }
+.en-events li:nth-last-child(-n+4) { border-bottom: 1px solid var(--line); }
+@media (max-width: 860px) { .en-events { grid-template-columns: 1fr 1fr; } .en-events li:nth-last-child(-n+4) { border-bottom: 0; } .en-events li:nth-last-child(-n+2) { border-bottom: 1px solid var(--line); } }
+.en-sub { margin: 0 0 22px; }
+.en-big { font-size: clamp(1.2rem, 1.8vw, 1.4rem); line-height: 1.35; color: var(--ink); font-weight: 600; margin: 0; }
+.en-two { list-style: none; margin: 14px 0 24px; padding: 0; }
+.en-two li { position: relative; padding: 12px 0 12px 20px; border-top: 1px solid var(--line); color: var(--ink); }
+.en-two li:last-child { border-bottom: 1px solid var(--line); }
+.en-two li::before { content: ""; position: absolute; left: 0; top: 1.28em; width: 7px; height: 7px; border-radius: 50%; background: var(--cobalt); }
+.en-voices-block { margin-top: clamp(48px, 6vw, 80px); }
+.en-voices-block > h3 { margin-bottom: 22px; }
+.en-voices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 28px); }
+.en-voice { margin: 0; background: var(--white); border-radius: var(--r); padding: clamp(20px, 2.4vw, 28px); display: flex; flex-direction: column; gap: 14px; }
+.en-voice blockquote { margin: 0; }
+.en-voice blockquote p { margin: 0; font-size: 1.125rem; line-height: 1.45; color: var(--ink); font-weight: 500; }
+.en-voice figcaption { font-size: .9375rem; line-height: 1.45; color: var(--ink-soft); }
+.en-voice figcaption b { color: var(--ink); font-weight: 600; }
+.en-voice .en-clip { align-self: flex-start; margin-top: auto; }
+.en-voice details { font-size: .875rem; }
+.en-voice summary { cursor: pointer; color: var(--cobalt); font-weight: 600; }
+.en-voice details p { margin: 10px 0 0; line-height: 1.55; }
+.en-voice-frame { max-width: 860px; margin-top: 22px; }
+.en-lists { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(32px, 5vw, 72px); margin-top: clamp(48px, 6vw, 80px); }
+.en-lists .en-record { margin-top: 12px; }
+.en-record-range li { grid-template-columns: 7.25rem minmax(0, 1fr); }
+@media (max-width: 860px) { .en-voices, .en-lists { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .en-record-range li { grid-template-columns: 1fr; gap: 2px; } }
+.en-price-plain .en-offer { box-shadow: var(--shadow-soft); }
+.en-who.en-who-wide { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+.en-who-wide .en-frame img { aspect-ratio: 3 / 2; object-position: 50% 40%; }
+@media (max-width: 860px) { .en-who.en-who-wide { grid-template-columns: 1fr; } }
 /* Parts a few older articles carry (moved from their inline styles, 2 Dec 2026) */
 .article-back { display: flex; flex-wrap: wrap; gap: 10px 28px; }
 div.article-back { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: var(--fs-small); }
