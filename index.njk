@@ -102,20 +102,15 @@ jsonld: |
       </ol>
       <p style="margin-top:20px"><a href="/event-interludes/#room">How a live session runs</a></p>
     </div>
-    <figure class="media">
-      <div class="plot" id="plot">
-        <svg viewBox="0 0 520 360" role="img" aria-label="A scatter plot whose points move into a wave, like a room moving together">
-          <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#DDE2EA" stroke-width="1"/></pattern></defs>
-          <rect x="44" y="12" width="464" height="308" fill="url(#grid)"/>
-          <line x1="44" y1="12" x2="44" y2="320" stroke="#545C6B" stroke-opacity=".6"/>
-          <line x1="44" y1="320" x2="508" y2="320" stroke="#545C6B" stroke-opacity=".6"/>
-          <text class="axis" x="-166" y="22" transform="rotate(-90)" text-anchor="middle">Behavioural phenotype</text>
-          <text class="axis" x="276" y="348" text-anchor="middle">Minutes into the session</text>
-          <g id="dots"></g>
-        </svg>
-      </div>
-      <figcaption>From a WELI workshop slide: "Go ahead and dance this."</figcaption>
-    </figure>
+    <div>
+      <h3>Three songs, three ways in.</h3>
+      <ul class="made-list">
+        <li><h3>Kangaroo Time</h3><p>Research / parallel cultural narrative. Kangaroo behaviour, carnival energy.</p></li>
+        <li><h3>Cabra da Peste</h3><p>Research / parallel cultural narrative. Goat research through a Brazilian lens.</p></li>
+        <li><h3>El Doctor</h3><p>Sci-fi. The science we imagine, as a pop song.</p></li>
+      </ul>
+      <p><a href="https://open.spotify.com/artist/50lLmw55L8IEvin7efZ063">Listen on Spotify</a> · <a href="https://music.apple.com/au/artist/weli/1705899792">Apple Music</a> · <a href="https://www.youtube.com/@welimusician">YouTube</a></p>
+    </div>
   </div>
 </section>
 
@@ -199,23 +194,6 @@ jsonld: |
 
 <script>
 (function(){
-  /* the method picture: scattered points glide once into a wave when the plot scrolls into view */
-  var g=document.getElementById('dots'),n=34,seed=7;
-  if(g){
-    function r(){seed=(seed*9301+49297)%233280;return seed/233280;}
-    for(var i=0;i<n;i++){
-      var x=60+r()*430,y=28+r()*270,tx=64+i*(420/(n-1)),ty=168+Math.sin(i/n*Math.PI*3)*72;
-      var c=document.createElementNS('http://www.w3.org/2000/svg','circle');
-      c.setAttribute('cx',x.toFixed(1));c.setAttribute('cy',y.toFixed(1));c.setAttribute('r',i===21?7:5.5);
-      c.setAttribute('class','dot'+(i===21?' you':''));
-      c.style.setProperty('--dx',(tx-x).toFixed(1)+'px');c.style.setProperty('--dy',(ty-y).toFixed(1)+'px');
-      g.appendChild(c);
-    }
-    var plot=document.getElementById('plot');
-    var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if(still||!('IntersectionObserver' in window)){plot.classList.add('moved');}
-    else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){setTimeout(function(){plot.classList.add('moved');},250);io.disconnect();}});},{threshold:.45});io.observe(plot);}
-  }
   /* the video loads from YouTube only when someone presses play */
   document.querySelectorAll('.video-facade').forEach(function(box){
     var btn=box.querySelector('.play');
