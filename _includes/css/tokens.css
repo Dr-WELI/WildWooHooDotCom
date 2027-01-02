@@ -2,7 +2,10 @@
    wildwoohoo.com design tokens: the one place these values live.
    The look, WELI 2026-11-20 (LIVE-TRUTH section 10): light, clear, soft, one
    precise colour. Soft ink text (never black), cobalt as the only accent,
-   one typeface (Mona Sans) at medium weights, short sentence-case labels.
+   body in Mona Sans; site architecture (nav, headings, buttons, labels,
+   footer wordmark) in Comfortaa, the brand-kit header font whose rounded
+   geometry matches the outlined WildWooHoo wordmark. Article/body text
+   stays Mona Sans.
    Contrast, measured: ink on paper 12.4:1; ink-soft on paper 6.4:1, on mist
    5.9:1; cobalt on paper 6.0:1, on mist 5.5:1; white on cobalt 6.3:1.
    Replaces palette v4's dark-first chrome (ink-night, gold, coral, teal, cyan).
@@ -29,6 +32,9 @@
 
   /* Type */
   --font: 'Mona Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Architecture only: rounded geometric lettering, as in the wordmark.
+     Never body or article text (brand-kit/FONTS.md, 2026-06-08). */
+  --font-arch: 'Comfortaa', 'Mona Sans', system-ui, sans-serif;
   --fs-body: 1.0625rem;
   --fs-small: .9375rem;
   --fs-label: .875rem;

@@ -523,3 +523,30 @@ div.article-back { margin-top: 40px; padding-top: 24px; border-top: 1px solid va
 /* a quoted line inside a row, e.g. the credit format on /bioacoustics/ (14 Dec 2026) */
 .row-body blockquote { margin: 1.2em 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--cobalt); color: var(--ink); }
 .row-body blockquote p { margin: 0; }
+
+/* =============================================================================
+   Logo typography in the architecture (2027-01-02).
+   The WildWooHoo wordmark (brand-kit/logos/wordmark.svg) is custom outlined
+   geometric monoline lettering: rounded terminals, circular o's, mixed case.
+   brand-kit/FONTS.md names Comfortaa as the header/nav/CTA font in that same
+   family. It is applied here to architecture only: brand, nav, headings,
+   buttons, section labels and the footer wordmark. Body and article text
+   stay in Mona Sans (--font) for reading.
+   ========================================================================== */
+.brand, .nav a, h1, h2, h3,
+.btn, .btn-line, .btn-quiet,
+.kicker, .work-kicker, .card-kicker, .jump-label, .track-name,
+.foot-name, .foot-h {
+  font-family: var(--font-arch);
+  letter-spacing: .01em;
+}
+h1, h2, h3, .brand, .btn, .btn-line { font-weight: 700; font-variation-settings: normal; }
+.nav a, .btn-quiet, .kicker, .work-kicker, .card-kicker, .foot-h { font-weight: 600; }
+/* Pill controls echo the wordmark's rounded terminals. */
+.btn, .btn-line { border-radius: 999px; }
+/* Article reading stays plain: titles and headings inside articles revert. */
+.article-head h1, .article-body h2, .article-body h3 {
+  font-family: var(--font); font-weight: 600; letter-spacing: -.02em;
+}
+/* Footer carries the real wordmark artwork, not typeset text. */
+.foot-name img { display: block; width: min(240px, 70vw); height: auto; }
