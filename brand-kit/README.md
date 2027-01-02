@@ -1,6 +1,6 @@
 # WildWooHoo — Brand Kit
 
-> *The animal kingdom - including us.*
+> *Music and audio-visual work based on science and research.*
 
 This kit contains everything needed to use the WildWooHoo brand: logo files, the wordmark, the colour palette, the spectrum, the typography system, the philosophy, and where to apply each. Downloadable, shareable, and ready for Canva, Gmail, presentation decks, social profiles, merchandise, and trademark filings.
 
@@ -10,7 +10,7 @@ This kit contains everything needed to use the WildWooHoo brand: logo files, the
 
 ## 1. The story in one paragraph
 
-WildWooHoo is a creative studio for the **animal kingdom - including us**. We draw parallels between animal and human societies through music, audiovisuals, and educational materials. The brand is built around three visual ideas:
+We are WildWooHoo Studio. We produce music and audio-visual work based on science and research, and offer the Sci Pop Energiser, workshops, keynotes and commissions, through music, audiovisuals, and educational materials. The brand is built around three visual ideas:
 
 1. **A single unified glyph** — the W of WildWooHoo, the H of "Hoo," and the two "oo" pairs are drawn as one connected figure on a black tile. Read one way it's a crown. Read another, it's a pair of glasses. Read closely, one of the o's becomes a musical note. The mark hides several identities in one outline — the brand's whole thesis (parallel worlds in a single body) compressed into a sigil.
 2. **The horizon-cut tile** — the black tile that holds the glyph has a soft semicircular pinch on each side at the midline. This horizon-cut shape is the brand's signature silhouette. It carries everywhere: the mark, the social profile picture, the OG card frame, accents in section dividers.
