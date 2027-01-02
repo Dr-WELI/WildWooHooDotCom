@@ -1,22 +1,22 @@
 ---
 layout: layouts/base.njk
 title: "Join the register: work with WildWooHoo"
-description: "Collaborate with WildWooHoo. The disciplines we work across, a register for creators, and partnership pathways for institutions and funders."
+description: "The WildWooHoo collaborator register, for artists and scientists who want to be considered for future funded projects. Form only, in your own words, with a link to specific work you made. Service pitches are not read."
 author: WildWooHoo Studio
 og:
   title: "Work with us: join the collaborator register"
-  description: "Book or commission WildWooHoo. Talks, workshops, school visits, songs, films and partnerships for institutions, funders, and commissioners."
+  description: "For artists and scientists who want to be considered for future funded WildWooHoo projects. Form only, in your own words, with a link to specific work you made."
   image: "https://wildwoohoo.com/og-card.png?v=20260711"
 twitter:
   title: "Work with us: join the collaborator register"
-  description: "Book or commission WildWooHoo. Talks, workshops, songs, films and partnerships."
+  description: "For artists and scientists who want to be considered for future funded WildWooHoo projects. Form only, in your own words."
 jsonld: |
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Back a project: fund new science-led work",
-    "description": "The WildWooHoo Creative Register for individual creators plus partner-with-us pathways for institutions, funders, and commissioners.",
-    "url": "https://wildwoohoo.com/collaborate/",
+    "name": "Join the register: work with WildWooHoo",
+    "description": "The WildWooHoo collaborator register for artists and scientists who want to be considered for future funded projects.",
+    "url": "https://wildwoohoo.com/open-calls/",
     "isPartOf": {"@type": "WebSite", "name": "WildWooHoo", "url": "https://wildwoohoo.com/"},
     "publisher": {"@id": "https://wildwoohoo.com/#org"}
   }
@@ -26,8 +26,34 @@ jsonld: |
     <p class="kicker">For artists and scientists</p>
     <h1 id="page-title">Join the register</h1>
     <p class="lede">We produce music and audio-visual work based on science and research, with collaborators credited on each project. This register is for people who want to be considered when we have a funded project. It is not a booking page, and joining does not mean paid work is available now.</p>
-    <p class="deal">Joining takes one short form. Any collaboration is agreed project by project, in writing, with credit on published outputs.</p>
+    <p class="deal">Joining takes one short form, written in your own words, with a link to specific work you made. The form is the only way in. Any collaboration is agreed project by project, in writing, with credit on published outputs.</p>
     <div class="actions"><a class="btn" href="#apply">Join the register</a></div>
+  </div>
+</section>
+
+<section class="section" aria-label="Read this first">
+  <div class="wrap">
+    <div class="row" id="read-first">
+      <h2 class="row-title">Read this first</h2>
+      <div class="row-body">
+        <p class="lead">This register is for people who make work. It is not a way to sell us a service.</p>
+        <ul class="terms">
+          <li><strong>Who it is for</strong>Musicians, filmmakers, animators, illustrators, choreographers, photographers, writers, researchers and other artists and scientists who want to be considered when we have a funded project.</li>
+          <li><strong>Who it is not for</strong>Anyone pitching a service: web design, SEO, marketing, social media management, animation or video packages, app development, AI tools or automation, lead generation, or a free audit of this site. Those pitches are not read and not answered, whether they arrive by email or through this form, and whether a person or an AI wrote them.</li>
+          <li><strong>Your own words</strong>Write the form yourself, briefly and specifically. What did you make, what was your role in it, and why this studio? Generic text that could be sent to any studio tells us nothing, and we can tell.</li>
+          <li><strong>One specific link</strong>Link to one finished piece of work you made, and say what you did on it. A homepage, a social feed or a list of services is not enough.</li>
+          <li><strong>Form only</strong>Please do not email your application or a pitch. Email is only for asking us to remove your details, or if the form is not accessible to you.</li>
+        </ul>
+        <h3>What happens next</h3>
+        <ol class="steps">
+          <li>We read your form and keep it on the register.</li>
+          <li>If a funded project fits your work, we contact you. Joining is not an offer of work, and there may be no suitable project for a long time.</li>
+          <li>If you do not hear from us, it means no fit yet, not a judgement on your work. We do not reply to every application.</li>
+          <li>Before any work starts, the project, the pay and the credit are agreed in writing.</li>
+        </ol>
+        <p style="margin-top:18px">Booking or commissioning us is different: organisers, researchers and funders use the <a href="/collaborate/#partner">enquiry form</a> with the date, place, audience and budget.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -35,7 +61,7 @@ jsonld: |
   <div class="wrap form-grid">
     <div>
       <h2 id="apply-title">Register</h2>
-      <p class="soft">Use this form only. Please do not email pitches for web design, animation, marketing or apps. We read short applications written in your own words, with a link to real work you made. If a funded project fits, we will contact you.</p>
+      <p class="soft">Form only. Short, specific, in your own words, with one link to finished work you made and your role in it. Service pitches are not read. If a funded project fits, we will contact you.</p>
     </div>
     <form class="form" method="POST" action="https://api.web3forms.com/submit" data-next="/collaborate/thanks/?form=open_calls">
       <input type="hidden" name="access_key" value="b394a16c-f720-4025-8cdc-04b354d5dc38">
@@ -61,11 +87,12 @@ jsonld: |
                   <option>Writer / story</option>
                   <option>Short-form / social producer</option>
                   <option>Behavioural / ecology researcher</option>
-                  <option>Designer / app developer</option>
+                  <option>Designer</option>
                   <option>Other</option></select>
       </div>
       <div class="field"><label for="oc-loc">City / region *</label><input id="oc-loc" type="text" name="location" autocomplete="address-level2" placeholder="e.g. Canberra, AU" required></div>
-      <div class="field full"><label for="oc-port">Two or three links to your work *</label><textarea id="oc-port" name="portfolio" rows="3" spellcheck="false" autocapitalize="off" placeholder="Spotify, YouTube, Vimeo, Behance, Instagram, personal site - paste up to 3 links" required></textarea></div>
+      <div class="field full"><label for="oc-port">Link to one finished piece of work you made *</label><input id="oc-port" type="url" name="work_link" spellcheck="false" autocapitalize="off" placeholder="One link, to the work itself, not a homepage or a feed" required></div>
+      <div class="field full"><label for="oc-role">Your role in that work *</label><input id="oc-role" type="text" name="your_role" placeholder="e.g. I produced and mixed the track; the singer is credited on the page" required></div>
       <fieldset class="areas full">
         <legend>Areas you'd like to collaborate on</legend>
         <p class="soft">Tick any that resonate. We will prioritise these when projects in those areas open.</p>
@@ -77,16 +104,18 @@ jsonld: |
           <label class="area"><input type="checkbox" name="area_photography" value="photography"> <span>Photography &amp; styling</span></label>
           <label class="area"><input type="checkbox" name="area_research" value="research"> <span>Research</span></label>
           <label class="area"><input type="checkbox" name="area_writing" value="writing-story"> <span>Writing &amp; story</span></label>
-          <label class="area"><input type="checkbox" name="area_design_apps" value="design-apps"> <span>Design + apps</span></label>
+          <label class="area"><input type="checkbox" name="area_design" value="design"> <span>Design</span></label>
         </div>
       </fieldset>
-      <div class="field full"><label for="oc-note">Anything you want to add?</label><textarea id="oc-note" name="note" rows="3" placeholder="Availability, languages, prior credits, accessibility needs - anything that helps us place you well. Optional."></textarea></div>
+      <div class="field full"><label for="oc-note">In your own words: why this studio, and what would you like to make with us? *</label><textarea id="oc-note" name="note" rows="4" placeholder="Two or three sentences, written by you. Name something specific in our work, and the kind of project you would fit. Availability and languages help too." required></textarea></div>
+      <label class="consent"><input type="checkbox" name="own_words" value="yes" required><span>I wrote this application myself, in my own words.</span></label>
+      <label class="consent"><input type="checkbox" name="not_a_pitch" value="yes" required><span>I am applying to be considered for future funded projects. I am not pitching a service.</span></label>
       <p class="soft full-row">Joining the register is not an offer of work. Any collaboration is agreed project by project, in writing, with credit on published outputs.</p>
       <label class="consent"><input type="checkbox" name="consent" required><span>I consent to WildWooHoo storing these details on its collaborator register so it can consider me for future projects. My details are not shared with third parties, and I can ask for them to be removed at any time by emailing hello@wildwoohoo.com.</span></label>
-      <p class="form-error" role="alert" hidden>Something went wrong - your text is still here. Or email <a href="mailto:hello@wildwoohoo.com?subject=Creative%20Register">hello@wildwoohoo.com</a>.</p>
+      <p class="form-error" role="alert" hidden>Something went wrong and the form did not send. Your text is still here. Please try again.</p>
       <div class="submit-row">
         <button class="btn" type="submit">Add me to the register</button>
-        <p class="soft">Form not working? Email <a href="mailto:hello@wildwoohoo.com?subject=Creative%20Register">hello@wildwoohoo.com</a> directly.</p>
+        <p class="soft">Form only, please. Email is only for removing your details, or if the form is not accessible to you: <a href="mailto:hello@wildwoohoo.com?subject=Collaborator%20register">hello@wildwoohoo.com</a>.</p>
       </div>
     </form>
   </div>
@@ -106,15 +135,15 @@ jsonld: |
           <li>Photography &amp; styling</li>
           <li>Research</li>
           <li>Writing &amp; story</li>
-          <li>Design &amp; apps</li>
+          <li>Design</li>
         </ul>
       </div>
     </div>
     <div class="row" id="contact-cta">
       <h2 class="row-title">Contact</h2>
       <div class="row-body">
-        <p>Tell us about the project and what you need. We will read it and reply.</p>
-        <div class="actions"><a class="btn-line" href="mailto:hello@wildwoohoo.com?subject=Partnership%20enquiry">Partnership enquiry</a></div>
+        <p>Organisers, researchers and funders: tell us the date, place, audience and budget. Artists and scientists: use the register form above.</p>
+        <div class="actions"><a class="btn-line" href="/collaborate/#partner">Book or commission us</a></div>
       </div>
     </div>
   </div>

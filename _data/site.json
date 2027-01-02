@@ -21,8 +21,7 @@
     },
     {
       "label": "Shop",
-      "url": "https://shop.wildwoohoo.com",
-      "external": true
+      "url": "/shop/"
     },
     {
       "label": "News",
