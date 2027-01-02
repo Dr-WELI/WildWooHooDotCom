@@ -55,6 +55,49 @@ jsonld: |
     ]
   }
 ---
+<style>
+/* Vinyl weave (2027-01-02): old-home elements, woven into the current
+   plain homepage. Text and order unchanged; decoration stays quiet. */
+.wwh-vinyl-row{display:flex;align-items:center;gap:14px;margin-top:14px}
+.wwh-vinyl-btn{display:flex;align-items:center;gap:14px;background:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit;text-align:left}
+.wwh-vinyl-btn:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:999px}
+.wwh-disc{flex:0 0 auto;width:64px;height:64px;border-radius:50%;position:relative;
+  background:repeating-radial-gradient(circle at 50% 50%,#17171c 0 2px,#23232b 2px 4px);
+  box-shadow:0 6px 18px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.14)}
+.wwh-disc::before{content:"";position:absolute;inset:21px;border-radius:50%;
+  background:conic-gradient(#e4572e,#f2b705,#2ea36b,#2470c9,#7b4bb7,#e4572e)}
+.wwh-disc::after{content:"";position:absolute;inset:29px;border-radius:50%;background:#f7f2e7}
+.wwh-vinyl-btn.is-playing .wwh-disc{animation:wwh-spin 2.4s linear infinite}
+@keyframes wwh-spin{to{transform:rotate(360deg)}}
+.wwh-vinyl-label{font-weight:700;line-height:1.25}
+.wwh-vinyl-label small{display:block;font-weight:400;opacity:.75;margin-top:2px}
+.wwh-stills{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0;padding:0;list-style:none}
+.wwh-stills li{margin:0}
+.wwh-stills img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.wwh-principles{margin:18px 0 0;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
+.wwh-principles span{opacity:.45;margin:0 .45em}
+.wwh-immersion{margin-top:24px;padding:20px;border-radius:14px;background:#17171c;color:#f7f2e7}
+.wwh-immersion h3{margin:0 0 8px;color:#f7f2e7}
+.wwh-immersion p{margin:0 0 14px}
+.wwh-immersion a{color:#ffd166;font-weight:700}
+.wwh-wordmark{overflow:hidden;text-align:center;padding:8px 0 0;line-height:1}
+.wwh-wordmark span{display:inline-block;font-weight:800;letter-spacing:.04em;
+  font-size:clamp(2rem,8.5vw,6.5rem);white-space:nowrap;
+  background:linear-gradient(100deg,#e4572e,#f2b705,#2ea36b,#2470c9,#7b4bb7,#e4572e);
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:wwh-sweep 7s ease-in-out 1}
+@keyframes wwh-sweep{from{background-position:110% 0}to{background-position:-110% 0}}
+@media (max-width:720px){
+  .wwh-stills{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;
+    margin-inline:-4px;padding-inline:4px}
+  .wwh-stills li{flex:0 0 72%;scroll-snap-align:start}
+  .wwh-disc{width:56px;height:56px}
+  .wwh-disc::before{inset:18px}.wwh-disc::after{inset:25px}
+}
+@media (prefers-reduced-motion:reduce){
+  .wwh-vinyl-btn.is-playing .wwh-disc,.wwh-wordmark span{animation:none}
+}
+</style>
 <section class="home-hero" aria-labelledby="home-title">
   <div class="wrap hero-split">
     <div>
@@ -73,7 +116,13 @@ jsonld: |
         </picture>
         <button class="play" type="button" aria-label="Play Kangaroo Time, the music video"></button>
       </div>
-      <figcaption>Kangaroo Time, the music video. AAAS Dance Your PhD Overall Winner 2024. <a href="/immersion/">Put your headphones on and open the immersion page</a>.</figcaption>
+      <figcaption>Kangaroo Time, the music video. AAAS Dance Your PhD Overall Winner 2024.</figcaption>
+      <div class="wwh-vinyl-row">
+        <button class="wwh-vinyl-btn" type="button" id="wwh-vinyl-play" aria-pressed="false">
+          <span class="wwh-disc" aria-hidden="true"></span>
+          <span class="wwh-vinyl-label">Play Kangaroo Time<small>Press play, the record spins</small></span>
+        </button>
+      </div>
     </figure>
   </div>
 </section>
@@ -88,10 +137,22 @@ jsonld: |
   </div>
 </section>
 
+<section class="section" aria-label="Stills from the work" style="padding-top:0">
+  <div class="wrap">
+    <ul class="wwh-stills">
+      <li><img src="/assets/img/energiser-room-800.jpg" width="800" height="600" loading="lazy" decoding="async" alt="A conference room standing and dancing during the Sci Pop Energiser."></li>
+      <li><img src="/assets/img/interludes-dance-this-720.jpg" width="720" height="540" loading="lazy" decoding="async" alt="People dancing together at a live WildWooHoo session."></li>
+      <li><img src="/assets/img/home-kangaroo-time-800.jpg" width="800" height="600" loading="lazy" decoding="async" alt="A still from the Kangaroo Time music video in a grassland."></li>
+      <li><img src="/assets/img/interludes-stage-800.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Dr WELI on stage at Llewellyn Hall."></li>
+    </ul>
+  </div>
+</section>
+
 <section class="section" id="method" aria-labelledby="method-title">
   <div class="wrap split">
     <div>
       <h2 id="method-title">How we work</h2>
+      <p class="wwh-principles">Belonging<span aria-hidden="true">·</span>Creativity<span aria-hidden="true">·</span>Participation</p>
       <p class="lead" style="margin-top:18px">We start with research and with the people behind it. Where we use field recordings, we use them only with permission, check the science with the researchers, and credit the species, place, researcher and project. Then we write the song, make the film, and invite people in.</p>
       <ol class="steps" style="margin-top:24px">
         <li>Listen to the research and the people behind it.</li>
@@ -110,6 +171,11 @@ jsonld: |
         <li><h3>El Doctor</h3><p>A sci-fi pop song, from imagined science rather than a research project.</p></li>
       </ul>
       <p><a href="https://open.spotify.com/artist/50lLmw55L8IEvin7efZ063">Listen on Spotify</a> · <a href="https://music.apple.com/au/artist/weli/1705899792">Apple Music</a> · <a href="https://www.youtube.com/@welimusician">YouTube</a></p>
+      <div class="wwh-immersion">
+        <h3>Headphones on</h3>
+        <p>Our old opening page, kept as it was: the showreel, the vinyl, and Kangaroo Time. Put your headphones on and sit back.</p>
+        <a href="/immersion/">Open the immersion page</a>
+      </div>
     </div>
   </div>
 </section>
@@ -173,6 +239,8 @@ jsonld: |
   </div>
 </section>
 
+<div class="wwh-wordmark" aria-hidden="true"><span>WILDWOOHOO</span></div>
+
 <section class="section deep" id="founder" aria-labelledby="founder-title">
   <div class="wrap">
     <h2 id="founder-title">Our founder</h2>
@@ -207,5 +275,28 @@ jsonld: |
       box.innerHTML='';box.appendChild(f);f.focus();
     });
   });
+  var vinyl=document.getElementById('wwh-vinyl-play');
+  var box=document.querySelector('.video-facade');
+  if(vinyl&&box){
+    vinyl.addEventListener('click',function(){
+      var frame=box.querySelector('iframe');
+      if(!frame){
+        var play=box.querySelector('.play');
+        if(play){play.click();}
+        frame=box.querySelector('iframe');
+        if(frame){frame.src=frame.src+'&enablejsapi=1';}
+        vinyl.classList.add('is-playing');vinyl.setAttribute('aria-pressed','true');
+        vinyl.querySelector('.wwh-vinyl-label').firstChild.textContent='Playing Kangaroo Time';
+      }else if(vinyl.classList.contains('is-playing')){
+        frame.contentWindow.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}),'*');
+        vinyl.classList.remove('is-playing');vinyl.setAttribute('aria-pressed','false');
+        vinyl.querySelector('.wwh-vinyl-label').firstChild.textContent='Play Kangaroo Time';
+      }else{
+        frame.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}),'*');
+        vinyl.classList.add('is-playing');vinyl.setAttribute('aria-pressed','true');
+        vinyl.querySelector('.wwh-vinyl-label').firstChild.textContent='Playing Kangaroo Time';
+      }
+    });
+  }
 })();
 </script>
