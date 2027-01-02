@@ -1,0 +1,194 @@
+{
+  "_comment": "News list for wildwoohoo.com. Newest first. To publish: add the article page under news/<slug>/index.njk, then add one entry at the top of items (or press for outside coverage). The news page and the home page Latest list read from here. Categories must match the filter buttons in categories.",
+  "categories": [
+    "Studio",
+    "Press",
+    "Recognition",
+    "Release",
+    "Opportunities"
+  ],
+  "items": [
+    {
+      "date": "2027-01-02",
+      "dateLabel": "2 January 2027",
+      "category": "Studio",
+      "title": "What is Sci Pop?",
+      "url": "/news/what-is-sci-pop/",
+      "summary": "Pop songs that start from science: our own research, other people's research, or science fiction. How we make them, and how field recordings are used with permission and credit.",
+      "external": false
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 December 2026",
+      "category": "Studio",
+      "title": "A talk in Brazil in honour of Professor Loeske Kruuk",
+      "url": "/news/loeske-kruuk-talk-ebio-2026/",
+      "summary": "Dr WELI went back to Ifes Campus de Alegre, where he studied biology, to give a talk in honour of his PhD supervisor: how do we measure evolution happening now?",
+      "external": false
+    },
+    {
+      "date": "2026-11-15",
+      "dateLabel": "15 November 2026",
+      "category": "Opportunities",
+      "title": "Open calls and opportunities, August 2026",
+      "url": "/news/opportunities-august-2026/",
+      "summary": "Updated: four Canberra and Sydney grants are still open, the Western Sydney micro-grants round has closed so it is dropped, and we added a new Western Australia digital art commission closing in two weeks.",
+      "external": false
+    },
+    {
+      "date": "2026-11-10",
+      "dateLabel": "10 November 2026",
+      "category": "Recognition",
+      "title": "Dr WELI wins an artsACT grant for bioacoustics in sci pop",
+      "url": "/news/artsact-grant-bioacoustics-2026/",
+      "summary": "artsACT has funded Dr WELI to explore how recordings of animals and places can become musical material for sci pop. Supported by the ACT Government through artsACT.",
+      "external": false
+    },
+    {
+      "date": "2026-08-03",
+      "dateLabel": "3 August 2026",
+      "category": "Recognition",
+      "title": "WELI to co-host The Visionaries Among Us at ANU",
+      "url": "/news/visionaries-among-us-2026/",
+      "summary": "Dr WELI joins science communicator Lee Constable to host ANU's alumni showcase on 15 August, alongside a Nobel Laureate and researchers in AI, astrophysics and deep history.",
+      "external": false
+    },
+    {
+      "date": "2026-07-16",
+      "dateLabel": "16 July 2026",
+      "category": "Studio",
+      "title": "Our paper on Sci Pop is now open access",
+      "url": "/news/sci-pop-founding-paper-2026/",
+      "summary": "Our paper setting out how we use the term Sci Pop is public on Zenodo, free to read and cite. Not a journal, not peer reviewed.",
+      "external": false
+    },
+    {
+      "date": "2026-06-26",
+      "dateLabel": "26 June 2026",
+      "category": "Studio",
+      "title": "Going Wild, the studio in the field",
+      "url": "/news/going-wild/",
+      "summary": "The WildWooHoo x WELI partnership reaches past its first animal, welcoming research labs that study wild animals to make more sci pop stories from wildlife.",
+      "external": false
+    },
+    {
+      "date": "2026-06-25",
+      "dateLabel": "25 June 2026",
+      "category": "Studio",
+      "title": "A career lane for science graduates drawn to film, music and culture",
+      "url": "/news/scientists-in-popular-music/",
+      "summary": "A field guide to where science meets film, entertainment and music: the bodies that broker the work, the directories that list it, and how a graduate starts.",
+      "external": false
+    },
+    {
+      "date": "2026-03-14",
+      "dateLabel": "14 March 2026",
+      "category": "Studio",
+      "title": "What we stand for, the commitments that guide the work",
+      "url": "/news/what-we-stand-for/",
+      "summary": "Participation, inclusion, equity, culture, emotion, translation and impact, grounded in the work the studio makes.",
+      "external": false
+    },
+    {
+      "date": "2025-11-01",
+      "dateLabel": "1 November 2025",
+      "category": "Recognition",
+      "title": "Falling Walls Engage 2025 names Science and the People in the Top 30",
+      "url": "/news/falling-walls-engage-2025/",
+      "summary": "Dr WELI's public-engagement project was recognised by the Falling Walls Foundation. WildWooHoo Studio formed afterwards.",
+      "external": false
+    },
+    {
+      "date": "2024-12-01",
+      "dateLabel": "1 December 2024",
+      "category": "Release",
+      "title": "Cabra da Peste released, a research-to-song commission",
+      "url": "/news/cabra-da-peste-2024/",
+      "summary": "An original song by WELI for the Etologia 2024 plenary in Brazil. Supported by Inspiring Australia ACT.",
+      "external": false
+    },
+    {
+      "date": "2024-09-01",
+      "dateLabel": "1 September 2024",
+      "category": "Release",
+      "title": "Kangaroo Time released, a song and film with a Canberra dance cast",
+      "url": "/news/kangaroo-time-2024/",
+      "summary": "Dr WELI's Kangaroo Time, made before the studio, turning his kangaroo research into a song, a music video and choreography.",
+      "external": false
+    },
+    {
+      "date": "2024-03-01",
+      "dateLabel": "1 March 2024",
+      "category": "Studio",
+      "title": "Kangaroo Time sync-licensed by three international broadcasters",
+      "url": "/news/sync-licensed-international/",
+      "summary": "MSNBC in the United States, UFA in Germany and Productions Mustang III in Canada. Master clips are held with cleared sync rights.",
+      "external": false
+    },
+    {
+      "date": "2024-02-26",
+      "dateLabel": "26 February 2024",
+      "category": "Recognition",
+      "title": "Kangaroo Time named AAAS Dance Your PhD Overall Winner 2024",
+      "url": "/news/dance-your-phd-2024/",
+      "summary": "It was the overall winner of the year's contest, from a peer-reviewed kangaroo study.",
+      "external": false
+    }
+  ],
+  "press": [
+    {
+      "date": "2024-05-04",
+      "dateLabel": "4 May 2024",
+      "category": "Press",
+      "title": "NPR, Ari Daniel, on science, art and identity",
+      "url": "https://www.npr.org/2024/05/04/1248446775/dance-your-phd-contest-winner-kangaroo-time-diversity",
+      "summary": "A longer piece on the research, the music and WELI's own story.",
+      "external": true
+    },
+    {
+      "date": "2024-02-28",
+      "dateLabel": "28 February 2024",
+      "category": "Press",
+      "title": "Smithsonian Magazine, Christian Thorsberg, on the winning video",
+      "url": "https://www.smithsonianmag.com/smart-news/watch-this-years-dance-your-phd-contest-winner-a-musical-celebration-of-kangaroo-behavior-180983865/",
+      "summary": "The magazine called it a musical celebration of kangaroo behaviour.",
+      "external": true
+    },
+    {
+      "date": "2024-02-28",
+      "dateLabel": "28 February 2024",
+      "category": "Press",
+      "title": "ABC News, Charlie Gore and Don Sheil, on the ANU academic behind it",
+      "url": "https://www.abc.net.au/news/2024-02-28/act-weli-anu-academic-dance-your-phd-kangaroo-time-socialisation/103519188",
+      "summary": "The story ran across Australia, covering the research and the performance.",
+      "external": true
+    },
+    {
+      "date": "2024-02-27",
+      "dateLabel": "27 February 2024",
+      "category": "Press",
+      "title": "The Guardian, Kelly Burke, on the global prize",
+      "url": "https://www.theguardian.com/science/2024/feb/27/kangaroo-time-anu-scientist-global-science-prize-aaas-dance-your-phd-competition",
+      "summary": "WELI told the paper it was like Eurovision, except they all have PhDs.",
+      "external": true
+    },
+    {
+      "date": "2024-02-27",
+      "dateLabel": "27 February 2024",
+      "category": "Press",
+      "title": "ANU Reporter, George Booth, on the journey to the prize",
+      "url": "https://reporter.anu.edu.au/all-stories/its-like-winning-eurovision-an-anu-graduates-journey-from-kangaroo-whisperer-to-global-dance-sensation",
+      "summary": "WELI described winning the contest as the equivalent of winning Eurovision.",
+      "external": true
+    },
+    {
+      "date": "2024-02-26",
+      "dateLabel": "26 February 2024",
+      "category": "Press",
+      "title": "Science Magazine, Sean Cummings, on the contest win",
+      "url": "https://www.science.org/content/article/kangaroo-research-wins-dance-phd-contest",
+      "summary": "The official announcement called it a video that carries meaning in its joyful madness.",
+      "external": true
+    }
+  ]
+}

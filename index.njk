@@ -205,8 +205,8 @@ jsonld: |
       </li>
       <li>
         <h3>For funders and partners</h3>
-        <p>Commission a song, film or live work from the studio, back a project as a funder or partner, or buy books, kits and other products in our shop. We talk first about the idea, the people, the budget and the timeline.</p>
-        <div class="go"><a href="/collaborate/">Back a project</a><a href="https://shop.wildwoohoo.com" rel="noopener">Visit the shop</a></div>
+        <p>Commission a song, film or live work from the studio, back a project as a funder or partner, or see what is coming in our shop on this site. We talk first about the idea, the people, the budget and the timeline.</p>
+        <div class="go"><a href="/collaborate/">Back a project</a><a href="/shop/">Visit the shop</a></div>
       </li>
       <li>
         <h3>For schools and public programs</h3>
@@ -261,9 +261,11 @@ jsonld: |
   <div class="wrap">
     <h2 id="latest-title" style="margin-bottom:24px">Latest</h2>
     <ul class="news-list">
-      <li><time datetime="2026-12-02">2 December 2026</time><a href="/news/loeske-kruuk-talk-ebio-2026/">A talk in Brazil in honour of Professor Loeske Kruuk</a></li>
-      <li><time datetime="2026-11-10">10 November 2026</time><a href="/news/artsact-grant-bioacoustics-2026/">Dr WELI wins an artsACT grant for bioacoustics in sci pop</a></li>
-      <li><time datetime="2026-08-03">3 August 2026</time><a href="/news/visionaries-among-us-2026/">WELI to co-host The Visionaries Among Us at ANU</a></li>
+      {%- for item in news.items %}
+      {%- if loop.index <= 3 %}
+      <li><time datetime="{{ item.date }}">{{ item.dateLabel }}</time><a href="{{ item.url }}">{{ item.title }}</a></li>
+      {%- endif %}
+      {%- endfor %}
     </ul>
     <p style="margin-top:20px"><a href="/news/">See all news</a></p>
   </div>
